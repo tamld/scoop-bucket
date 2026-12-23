@@ -1,16 +1,16 @@
 {
-  "version": "0.27.1",
+  "version": "0.28.0",
   "description": "Zero-Trust Process & Capability Harness for AI Agents",
   "homepage": "https://github.com/tamld/g8s",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/tamld/g8s/releases/download/v0.27.1/g8s_0.27.1_windows_amd64.zip",
-      "hash": "b9eaf4c262096125b98c8d69e6af1459115c0343c6ee003440cfe61dd2101547"
+      "url": "https://github.com/tamld/g8s/releases/download/v0.28.0/g8s_0.28.0_windows_amd64.zip",
+      "hash": "fb50c693e8c60511a350467725cd4b574ff396dda5b54725556104747b5318e9"
     },
     "arm64": {
-      "url": "https://github.com/tamld/g8s/releases/download/v0.27.1/g8s_0.27.1_windows_arm64.zip",
-      "hash": "543584934b56fd4219d39df9d51144499447ec493c1b7d40d4a623cec5ad989f"
+      "url": "https://github.com/tamld/g8s/releases/download/v0.28.0/g8s_0.28.0_windows_arm64.zip",
+      "hash": "8dbe417b2ef01a9a31767ebd4bbef384b43fd733a2324df3dd4e40a39ace64ed"
     }
   },
   "bin": "g8s.exe",
